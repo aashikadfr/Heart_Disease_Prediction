@@ -1,8 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Created on Sun Mar  9 18:36:17 2025
-
-@author: abhia
+@author: aashikadfr
 """
 
 import numpy as np
