@@ -3,7 +3,7 @@ import pickle
 import streamlit as st
 
 # Load the saved model
-loaded_model = pickle.load(open(r'C:\Users\abhia\OneDrive\Desktop\Heart_Attack_Predictor\trained_model.sav', 'rb'))
+loaded_model = pickle.load(open(r'C:\Users\aashi\OneDrive\Desktop\Heart_Attack_Predictor\trained_model.sav', 'rb'))
 
 def heart_disease_prediction(input_data):
     input_data_as_numpy_array = np.asarray(input_data, dtype=float)
